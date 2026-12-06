@@ -1,0 +1,14 @@
+﻿{
+  "Name": "TV Series",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "HXQcAUs2ZE6kaFnbAKXaSw",
+  "Reference": "Za5uSWdFs0a_LuWB1uDuOQ/HXQcAUs2ZE6kaFnbAKXaSw",
+  "ParentRef": "Za5uSWdFs0a_LuWB1uDuOQ/MVZ3UEf_MEqb3HDT5ffc-w",
+  "Created": "2026-12-03T14:34:24.820223Z",
+  "Updated": "2026-12-03T14:34:24.820223Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Rate",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "CiEqf7C3AEK6zoqd22AtiA",
+  "Reference": "Za5uSWdFs0a_LuWB1uDuOQ/CiEqf7C3AEK6zoqd22AtiA",
+  "ParentRef": "Za5uSWdFs0a_LuWB1uDuOQ/MVZ3UEf_MEqb3HDT5ffc-w",
+  "Created": "2026-12-03T14:34:07.2810163Z",
+  "Updated": "2026-12-03T14:34:07.2810163Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

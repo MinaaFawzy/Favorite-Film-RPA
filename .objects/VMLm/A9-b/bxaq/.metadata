@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge IMDb Ratings, Reviews, and Where to Watc",
+  "Type": "Screen",
+  "Id": "bxaqLX36C0C1fBeqg_bfQg",
+  "Reference": "Za5uSWdFs0a_LuWB1uDuOQ/bxaqLX36C0C1fBeqg_bfQg",
+  "ParentRef": "Za5uSWdFs0a_LuWB1uDuOQ/A9-boJgf2kSZljsoBP7_Fw",
+  "Created": "2026-12-03T12:45:30.5590266Z",
+  "Updated": "2026-12-03T12:45:30.5590266Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.7.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

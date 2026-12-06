@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ZZjYUXTfmEG7RAU6D_UW6g" Reference="Za5uSWdFs0a_LuWB1uDuOQ/dSjgcIHht0q6aMpABflM7Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="imdb.com/title/tt37433759" DesignTimeRectangle="1224, 504, 34, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='__next' tag='DIV' innertext='*' idx='41' /&gt;" Guid="f471963d-4c48-42a0-8263-fbfa34518453" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Trinity (TV Series 2026– ) - IMDb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="26c29b3f666feb512e2494f5c3ad779c.jpg" xmlns="">0LjB79P6QIU-TGhwLrJ9S3g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

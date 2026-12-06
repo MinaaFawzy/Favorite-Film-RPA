@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vQax_5Hx4UiSH7FiZLLwZQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="imdb.com/title/tt0068646" DesignTimeRectangle="8, 88, 1366, 648" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='The Godfather (1972) - IMDb - Microsoft Edge' role='pane' /&gt;&lt;ctrl idx='60' role='pane' /&gt;" Guid="ab5d5a7c-1946-454c-845b-1ee586ad52bd" ScopeSelectorArgument="&lt;wnd app='msedge.exe' cls='Chrome_WidgetWin_1' title='The Godfather (1972) - IMDb - Personal - Microsoft​ Edge' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d3fc69ff12022ed6228d7a966d22530a.jpg" xmlns="">0yKVJixmbyEWv-goF9GdBRw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

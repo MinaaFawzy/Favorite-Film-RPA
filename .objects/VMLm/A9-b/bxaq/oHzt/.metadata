@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT suggestion-search",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "oHztEDEVo0uKe7yPVoQXYQ",
+  "Reference": "Za5uSWdFs0a_LuWB1uDuOQ/oHztEDEVo0uKe7yPVoQXYQ",
+  "ParentRef": "Za5uSWdFs0a_LuWB1uDuOQ/bxaqLX36C0C1fBeqg_bfQg",
+  "Created": "2026-12-03T12:46:35.6405728Z",
+  "Updated": "2026-12-03T12:46:35.6405728Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Z4UKAK4Xq0GUZ5TqbDQbnQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="imdb.com/title/tt0068646" DesignTimeRectangle="180, 138, 773, 87" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='react-autowhatever-navSuggestionSearch--item-0' tag='A' /&gt;" Guid="40bc57a2-5a6b-47c8-ae8c-be85bbf5d436" ScopeSelectorArgument="&lt;html app='msedge.exe' title='The Godfather (1972) - IMDb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="6ed0b1562261af471dd937cabcb9f66d.jpg" xmlns="">0cMVPM_H0s02jAZS_ljiDYw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

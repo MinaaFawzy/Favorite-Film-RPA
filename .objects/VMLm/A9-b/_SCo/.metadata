@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge Trinity (TV Series 2026– ) - IMDb",
+  "Type": "Screen",
+  "Id": "_SCoz0nEzkKYbMtBZf3hQA",
+  "Reference": "Za5uSWdFs0a_LuWB1uDuOQ/_SCoz0nEzkKYbMtBZf3hQA",
+  "ParentRef": "Za5uSWdFs0a_LuWB1uDuOQ/A9-boJgf2kSZljsoBP7_Fw",
+  "Created": "2026-12-03T12:55:19.4006218Z",
+  "Updated": "2026-12-03T12:55:19.4006218Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="nBy-45Ih20u5nIolYz1CQQ" Reference="Za5uSWdFs0a_LuWB1uDuOQ/ja80gpsgR0-Ucpu81PC_2Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="imdb.com/title/tt37433759" DesignTimeRectangle="189, 528, 47, 20" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='presentation' idx='2' isleaf='1' tag='LI' /&gt;" Guid="ca5236b8-1830-4296-8110-e09f7401494b" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Trinity (TV Series 2026– ) - IMDb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="574d39a9ca878dc7729a67b0f66de096.jpg" xmlns="">0Yb58eJW-ZU6tyFEcxh6iQg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

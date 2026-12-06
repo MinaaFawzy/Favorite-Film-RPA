@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Trinity",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ufS6cc_wdU2kPil1OmTicw",
+  "Reference": "Za5uSWdFs0a_LuWB1uDuOQ/ufS6cc_wdU2kPil1OmTicw",
+  "ParentRef": "Za5uSWdFs0a_LuWB1uDuOQ/_SCoz0nEzkKYbMtBZf3hQA",
+  "Created": "2026-12-03T13:01:28.4716979Z",
+  "Updated": "2026-12-03T13:01:28.4716979Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

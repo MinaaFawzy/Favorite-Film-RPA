@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="m9OMl9xSJUOU5zYSjQ0Hew" Reference="Za5uSWdFs0a_LuWB1uDuOQ/K9P3b0SDaEuMI9j8E7851A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="imdb.com/title/tt15203646" CVScreenId="b4dba65a-4b21-4c82-8f80-20e565df3af6" CvTextArea="961, 500, 59, 18" CvTextArgument="7.4/10" CvType="Text" DesignTimeRectangle="983, 498, 29, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='*' parentid='__next' tag='SPAN' class='sc-a30a09c4-1 leFYws' parentclass='sc-a30a09c4-2 bRKtAc' /&gt;" Guid="41c3e684-1f0c-4677-92b5-1d56f94351ca" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Bad Monkey (TV Series 2024– ) - IMDb' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="946, 478, 96, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='IMDb RATING' parentid='__next' tag='DIV' type='' class='sc-a3dab77e-1 czAxxU' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='IMDb RATING' /&gt;" Guid="3412ef5d-3c65-4d84-8bff-ed4f1b509ac1" SearchSteps="FuzzySelector" />
+          <Target DesignTimeRectangle="1012, 498, 26, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='/10' parentid='__next' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='/10' /&gt;" Guid="15e2db40-d12b-4f98-a411-99a966c4ef47" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="5f8fba81e9c697f2ec83c86f4919ac70.jpg" xmlns="">0nyR97IK1tEywieqUjj-sOQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

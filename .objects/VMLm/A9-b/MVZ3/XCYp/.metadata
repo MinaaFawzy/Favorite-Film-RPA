@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Bad Monkey(1)",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "XCYpjiF6ukuBUoq1VEqwGw",
+  "Reference": "Za5uSWdFs0a_LuWB1uDuOQ/XCYpjiF6ukuBUoq1VEqwGw",
+  "ParentRef": "Za5uSWdFs0a_LuWB1uDuOQ/MVZ3UEf_MEqb3HDT5ffc-w",
+  "Created": "2026-12-03T14:38:42.6797582Z",
+  "Updated": "2026-12-03T14:38:42.6797582Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="_kBg8eWGd06nRKLXsutZVQ" Reference="Za5uSWdFs0a_LuWB1uDuOQ/CiEqf7C3AEK6zoqd22AtiA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="imdb.com/title/tt15203646" DesignTimeRectangle="964, 498, 29, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl parentid='__next' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' tag='SPAN' type='' class='sc-a30a09c4-1 leFYws' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='*' /&gt;" Guid="261a3a98-4095-435d-b36a-d24bb3ab4356" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Bad Monkey (TV Series 2024– ) - IMDb' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="da82dc84962842abb54513c4c7ea9c7a.jpg" xmlns="">02yAq-16c-UGVrx39khb93g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
