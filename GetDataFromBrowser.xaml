@@ -119,25 +119,25 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence sap:VirtualizedContainerService.HintSize="650,979" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence sap:VirtualizedContainerService.HintSize="722,2415" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge IMDb Search about Film" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="616,896" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" ScopeGuid="a84d50e2-b8dc-4ec1-a590-b77a2700d947" Version="V2">
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Edge IMDb Search about Film" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="688,2355" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" ScopeGuid="a84d50e2-b8dc-4ec1-a590-b77a2700d947" Version="V2">
         <uix:NApplicationCard.Body>
           <ActivityAction x:TypeArguments="x:Object">
             <ActivityAction.Argument>
               <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
             </ActivityAction.Argument>
-            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,701" sap2010:WorkflowViewState.IdRef="Sequence_4">
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="686,2160" sap2010:WorkflowViewState.IdRef="Sequence_4">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <ui:Activate DelayBefore="{x:Null}" DelayMS="{x:Null}" sap:VirtualizedContainerService.HintSize="416,119" sap2010:WorkflowViewState.IdRef="Activate_2">
+              <ui:Activate DelayBefore="{x:Null}" DelayMS="{x:Null}" sap:VirtualizedContainerService.HintSize="652,119" sap2010:WorkflowViewState.IdRef="Activate_2">
                 <ui:Activate.Target>
                   <ui:Target ClippingRegion="{x:Null}" Element="{x:Null}" Selector="{x:Null}" Id="3458dbab-1f71-4d8f-b837-059399b8edff">
                     <ui:Target.TimeoutMS>
@@ -149,8 +149,8 @@
                   </ui:Target>
                 </ui:Activate.Target>
               </ui:Activate>
-              <ui:MaximizeWindow Window="{x:Null}" DisplayName="Maximize Window" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="MaximizeWindow_2" />
-              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'search bar'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" Text="[in_strFilmName]" Version="V5">
+              <ui:MaximizeWindow Window="{x:Null}" DisplayName="Maximize Window" sap:VirtualizedContainerService.HintSize="652,57" sap2010:WorkflowViewState.IdRef="MaximizeWindow_2" />
+              <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'search bar'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="652,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" Text="[in_strFilmName]" Version="V5">
                 <uix:NTypeInto.Target>
                   <uix:TargetAnchorable BrowserURL="imdb.com" ContentHash="r1Vw1MYMMkeCaigsriIabg" DesignTimeRectangle="238, 100, 659, 32" ElementType="DropDown" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='suggestion-search' tag='INPUT' /&gt;" Guid="1c41179b-46d4-48dc-b755-2d885e6e9f14" InformativeScreenshot="3bd534bc36570664ade5ad123f4cbb40.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/oHztEDEVo0uKe7yPVoQXYQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='IMDb: Ratings, Reviews, and Where to Watch the Best Movies &amp;amp; TV Shows' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                 </uix:NTypeInto.Target>
@@ -165,9 +165,9 @@
                   </uix:VerifyExecutionTypeIntoOptions>
                 </uix:NTypeInto.VerifyOptions>
               </uix:NTypeInto>
-              <uix:NCheckState DisplayName="Check App State 'FilmExists'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="NCheckState_4" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" Timeout="2" Version="V5">
+              <uix:NCheckState DisplayName="Check App State 'FilmExists'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,1678" sap2010:WorkflowViewState.IdRef="NCheckState_4" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" Timeout="2" Version="V5">
                 <uix:NCheckState.IfExists>
-                  <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,420" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                  <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,591" sap2010:WorkflowViewState.IdRef="Sequence_13">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
@@ -178,7 +178,7 @@
                         <uix:TargetAnchorable BrowserURL="imdb.com" ContentHash="WBy2EpB_AEiHmDwBSAR2UQ" DesignTimeRectangle="180, 138, 773, 87" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='react-autowhatever-navSuggestionSearch--item-0' tag='A' /&gt;" Guid="ff68cd90-de31-48c7-a140-9f83b64ca5fc" InformativeScreenshot="990377355c1212b62a97496dd374d677.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/S_EnCUzOEE-KM3YT4mOmkw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='IMDb: Ratings, Reviews, and Where to Watch the Best Movies &amp;amp; TV Shows' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
                       </uix:NClick.Target>
                     </uix:NClick>
-                    <Assign sap:VirtualizedContainerService.HintSize="616,166" sap2010:WorkflowViewState.IdRef="Assign_5">
+                    <Assign sap:VirtualizedContainerService.HintSize="616,175" sap2010:WorkflowViewState.IdRef="Assign_5">
                       <Assign.To>
                         <OutArgument x:TypeArguments="x:String">[out_strFilmExists]</OutArgument>
                       </Assign.To>
@@ -186,21 +186,184 @@
                         <InArgument x:TypeArguments="x:String">["Yes"]</InArgument>
                       </Assign.Value>
                     </Assign>
+                    <uix:NCheckState DisplayName="Check App State 'Film Name'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" Timeout="2" Version="V5">
+                      <uix:NCheckState.IfExists>
+                        <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,194" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uix:NGetText ContinueOnError="False" DisplayName="Get Text 'Film Name'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,134" sap2010:WorkflowViewState.IdRef="NGetText_13" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" TextString="[out_strRealFilmName]" Timeout="2" Version="V5">
+                            <uix:NGetText.ScrapingOptions>
+                              <InArgument x:TypeArguments="uix:NScrapingOptions" />
+                            </uix:NGetText.ScrapingOptions>
+                            <uix:NGetText.Target>
+                              <uix:TargetAnchorable BrowserURL="imdb.com/title/tt15203646" ContentHash="nl8bu4tfw0K-ojncpW1QJA" DesignTimeRectangle="68, 471, 262, 58" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='hero__primary-text' parentid='__next' tag='SPAN' /&gt;" Guid="2b01fc29-4473-4c38-a345-61e694824efc" InformativeScreenshot="496664847279828da84ac920bce88268.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/XCYpjiF6ukuBUoq1VEqwGw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Bad Monkey (TV Series 2024– ) - IMDb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                            </uix:NGetText.Target>
+                          </uix:NGetText>
+                        </Sequence>
+                      </uix:NCheckState.IfExists>
+                      <uix:NCheckState.IfNotExists>
+                        <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,226" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Assign sap:VirtualizedContainerService.HintSize="616,166" sap2010:WorkflowViewState.IdRef="Assign_1">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:String">[out_strRealFilmName]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:String">["Unknown"]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                        </Sequence>
+                      </uix:NCheckState.IfNotExists>
+                      <uix:NCheckState.Target>
+                        <uix:TargetAnchorable BrowserURL="imdb.com/title/tt0068646" ContentHash="vVulxK4_bUKtozKYuU7Xow" DesignTimeRectangle="68, 471, 306, 58" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='hero__primary-text' parentid='__next' tag='SPAN' /&gt;" Guid="4691bdc2-a430-4dff-b623-fb41687c7bb2" InformativeScreenshot="34efb93a2f8faf1c1156bf3ef3669056.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/SwORuxBYQkKXdKLj067jtQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='The Godfather (1972) - IMDb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NCheckState.Target>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </uix:NCheckState>
+                    <uix:NCheckState DisplayName="Check App State 'Film Rate'" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="616,57" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" Timeout="2" Version="V5">
+                      <uix:NCheckState.IfExists>
+                        <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,194" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uix:NGetText ContinueOnError="False" DisplayName="Get Text 'Rate'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,134" sap2010:WorkflowViewState.IdRef="NGetText_11" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" TextString="[out_strFilmRate]" Timeout="2" Version="V5">
+                            <uix:NGetText.Target>
+                              <uix:TargetAnchorable BrowserURL="imdb.com/title/tt15203646" ContentHash="_kBg8eWGd06nRKLXsutZVQ" DesignTimeRectangle="964, 498, 29, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl parentid='__next' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' tag='SPAN' type='' class='sc-a30a09c4-1 leFYws' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='*' /&gt;" Guid="261a3a98-4095-435d-b36a-d24bb3ab4356" InformativeScreenshot="da82dc84962842abb54513c4c7ea9c7a.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/CiEqf7C3AEK6zoqd22AtiA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Bad Monkey (TV Series 2024– ) - IMDb' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive" />
+                            </uix:NGetText.Target>
+                          </uix:NGetText>
+                        </Sequence>
+                      </uix:NCheckState.IfExists>
+                      <uix:NCheckState.IfNotExists>
+                        <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,226" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Assign sap:VirtualizedContainerService.HintSize="616,166" sap2010:WorkflowViewState.IdRef="Assign_2">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:String">[out_strFilmRate]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:String">["Unknown"]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                        </Sequence>
+                      </uix:NCheckState.IfNotExists>
+                      <uix:NCheckState.Target>
+                        <uix:TargetAnchorable BrowserURL="imdb.com/title/tt15203646" CVScreenId="b4dba65a-4b21-4c82-8f80-20e565df3af6" ContentHash="m9OMl9xSJUOU5zYSjQ0Hew" CvTextArea="961, 500, 59, 18" CvTextArgument="7.4/10" CvType="Text" DesignTimeRectangle="983, 498, 29, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='*' parentid='__next' tag='SPAN' class='sc-a30a09c4-1 leFYws' parentclass='sc-a30a09c4-2 bRKtAc' /&gt;" Guid="41c3e684-1f0c-4677-92b5-1d56f94351ca" InformativeScreenshot="5f8fba81e9c697f2ec83c86f4919ac70.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/K9P3b0SDaEuMI9j8E7851A" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Bad Monkey (TV Series 2024– ) - IMDb' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+                          <uix:TargetAnchorable.Anchors>
+                            <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                              <uix:Target DesignTimeRectangle="946, 478, 96, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='IMDb RATING' parentid='__next' tag='DIV' type='' class='sc-a3dab77e-1 czAxxU' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='IMDb RATING' /&gt;" Guid="3412ef5d-3c65-4d84-8bff-ed4f1b509ac1" SearchSteps="FuzzySelector" />
+                              <uix:Target DesignTimeRectangle="1012, 498, 26, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='/10' parentid='__next' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='/10' /&gt;" Guid="15e2db40-d12b-4f98-a411-99a966c4ef47" SearchSteps="FuzzySelector" />
+                            </scg:List>
+                          </uix:TargetAnchorable.Anchors>
+                        </uix:TargetAnchorable>
+                      </uix:NCheckState.Target>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </uix:NCheckState>
+                    <uix:NCheckState DisplayName="Check App State 'Film Pop'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="616,48" sap2010:WorkflowViewState.IdRef="NCheckState_3" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" Timeout="2" Version="V5">
+                      <uix:NCheckState.IfExists>
+                        <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,194" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uix:NGetText ContinueOnError="True" DisplayName="Get Text 'Pop'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,134" sap2010:WorkflowViewState.IdRef="NGetText_12" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" TextString="[out_strFilmPop]" Timeout="2" Version="V5">
+                            <uix:NGetText.ScrapingOptions>
+                              <InArgument x:TypeArguments="uix:NScrapingOptions" />
+                            </uix:NGetText.ScrapingOptions>
+                            <uix:NGetText.Target>
+                              <uix:TargetAnchorable BrowserURL="imdb.com/title/tt15203646" ContentHash="0mj_XUOC8Uys7N7qttqHBA" DesignTimeRectangle="1205, 504, 34, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='__next' tag='DIV' type='' class='sc-eacc1187-1 cEqTcp' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="74d69830-5bf8-4342-a8b7-e1338e26f01d" InformativeScreenshot="b58979cc6e175c1ca0405d4447f864e5.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/HXQcAUs2ZE6kaFnbAKXaSw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Bad Monkey (TV Series 2024– ) - IMDb' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive" />
+                            </uix:NGetText.Target>
+                          </uix:NGetText>
+                        </Sequence>
+                      </uix:NCheckState.IfExists>
+                      <uix:NCheckState.IfNotExists>
+                        <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,226" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <Assign sap:VirtualizedContainerService.HintSize="616,166" sap2010:WorkflowViewState.IdRef="Assign_3">
+                            <Assign.To>
+                              <OutArgument x:TypeArguments="x:String">[out_strFilmPop]</OutArgument>
+                            </Assign.To>
+                            <Assign.Value>
+                              <InArgument x:TypeArguments="x:String">["Unknown"]</InArgument>
+                            </Assign.Value>
+                          </Assign>
+                        </Sequence>
+                      </uix:NCheckState.IfNotExists>
+                      <uix:NCheckState.Target>
+                        <uix:TargetAnchorable BrowserURL="imdb.com/title/tt37433759" ContentHash="ZZjYUXTfmEG7RAU6D_UW6g" DesignTimeRectangle="1224, 504, 34, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='__next' tag='DIV' innertext='*' idx='41' /&gt;" Guid="f471963d-4c48-42a0-8263-fbfa34518453" InformativeScreenshot="26c29b3f666feb512e2494f5c3ad779c.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/dSjgcIHht0q6aMpABflM7Q" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Trinity (TV Series 2026– ) - IMDb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                      </uix:NCheckState.Target>
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                    </uix:NCheckState>
                   </Sequence>
                 </uix:NCheckState.IfExists>
                 <uix:NCheckState.IfNotExists>
-                  <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,226" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                  <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,751" sap2010:WorkflowViewState.IdRef="Sequence_14">
                     <sap:WorkflowViewStateService.ViewState>
                       <scg:Dictionary x:TypeArguments="x:String, x:Object">
                         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                       </scg:Dictionary>
                     </sap:WorkflowViewStateService.ViewState>
-                    <Assign sap:VirtualizedContainerService.HintSize="616,166" sap2010:WorkflowViewState.IdRef="Assign_4">
+                    <Assign sap:VirtualizedContainerService.HintSize="616,175" sap2010:WorkflowViewState.IdRef="Assign_4">
                       <Assign.To>
                         <OutArgument x:TypeArguments="x:String">[out_strFilmExists]</OutArgument>
                       </Assign.To>
                       <Assign.Value>
                         <InArgument x:TypeArguments="x:String">["No"]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <Assign sap:VirtualizedContainerService.HintSize="616,175" sap2010:WorkflowViewState.IdRef="Assign_6">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:String">[out_strRealFilmName]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:String">[""]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <Assign sap:VirtualizedContainerService.HintSize="616,175" sap2010:WorkflowViewState.IdRef="Assign_7">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:String">[out_strFilmRate]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:String">[""]</InArgument>
+                      </Assign.Value>
+                    </Assign>
+                    <Assign sap:VirtualizedContainerService.HintSize="616,166" sap2010:WorkflowViewState.IdRef="Assign_8">
+                      <Assign.To>
+                        <OutArgument x:TypeArguments="x:String">[out_strFilmPop]</OutArgument>
+                      </Assign.To>
+                      <Assign.Value>
+                        <InArgument x:TypeArguments="x:String">[""]</InArgument>
                       </Assign.Value>
                     </Assign>
                   </Sequence>
@@ -210,146 +373,7 @@
                 </uix:NCheckState.Target>
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                  </scg:Dictionary>
-                </sap:WorkflowViewStateService.ViewState>
-              </uix:NCheckState>
-              <uix:NCheckState DisplayName="Check App State 'Film Name'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" Timeout="2" Version="V5">
-                <uix:NCheckState.IfExists>
-                  <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,194" sap2010:WorkflowViewState.IdRef="Sequence_7">
-                    <sap:WorkflowViewStateService.ViewState>
-                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                      </scg:Dictionary>
-                    </sap:WorkflowViewStateService.ViewState>
-                    <uix:NGetText ContinueOnError="False" DisplayName="Get Text 'Film Name'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,134" sap2010:WorkflowViewState.IdRef="NGetText_13" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" TextString="[out_strRealFilmName]" Timeout="2" Version="V5">
-                      <uix:NGetText.ScrapingOptions>
-                        <InArgument x:TypeArguments="uix:NScrapingOptions" />
-                      </uix:NGetText.ScrapingOptions>
-                      <uix:NGetText.Target>
-                        <uix:TargetAnchorable BrowserURL="imdb.com/title/tt15203646" ContentHash="nl8bu4tfw0K-ojncpW1QJA" DesignTimeRectangle="68, 471, 262, 58" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='hero__primary-text' parentid='__next' tag='SPAN' /&gt;" Guid="2b01fc29-4473-4c38-a345-61e694824efc" InformativeScreenshot="496664847279828da84ac920bce88268.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/XCYpjiF6ukuBUoq1VEqwGw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Bad Monkey (TV Series 2024– ) - IMDb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                      </uix:NGetText.Target>
-                    </uix:NGetText>
-                  </Sequence>
-                </uix:NCheckState.IfExists>
-                <uix:NCheckState.IfNotExists>
-                  <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,226" sap2010:WorkflowViewState.IdRef="Sequence_8">
-                    <sap:WorkflowViewStateService.ViewState>
-                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                      </scg:Dictionary>
-                    </sap:WorkflowViewStateService.ViewState>
-                    <Assign sap:VirtualizedContainerService.HintSize="616,166" sap2010:WorkflowViewState.IdRef="Assign_1">
-                      <Assign.To>
-                        <OutArgument x:TypeArguments="x:String">[out_strRealFilmName]</OutArgument>
-                      </Assign.To>
-                      <Assign.Value>
-                        <InArgument x:TypeArguments="x:String">["Unknown"]</InArgument>
-                      </Assign.Value>
-                    </Assign>
-                  </Sequence>
-                </uix:NCheckState.IfNotExists>
-                <uix:NCheckState.Target>
-                  <uix:TargetAnchorable BrowserURL="imdb.com/title/tt0068646" ContentHash="vVulxK4_bUKtozKYuU7Xow" DesignTimeRectangle="68, 471, 306, 58" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='hero__primary-text' parentid='__next' tag='SPAN' /&gt;" Guid="4691bdc2-a430-4dff-b623-fb41687c7bb2" InformativeScreenshot="34efb93a2f8faf1c1156bf3ef3669056.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/SwORuxBYQkKXdKLj067jtQ" ScopeSelectorArgument="&lt;html app='msedge.exe' title='The Godfather (1972) - IMDb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                </uix:NCheckState.Target>
-                <sap:WorkflowViewStateService.ViewState>
-                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                  </scg:Dictionary>
-                </sap:WorkflowViewStateService.ViewState>
-              </uix:NCheckState>
-              <uix:NCheckState DisplayName="Check App State 'Film Rate'" EnableIfNotExists="False" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="652,499" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" Timeout="2" Version="V5">
-                <uix:NCheckState.IfExists>
-                  <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,194" sap2010:WorkflowViewState.IdRef="Sequence_9">
-                    <sap:WorkflowViewStateService.ViewState>
-                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                      </scg:Dictionary>
-                    </sap:WorkflowViewStateService.ViewState>
-                    <uix:NGetText ContinueOnError="False" DisplayName="Get Text 'Rate'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,134" sap2010:WorkflowViewState.IdRef="NGetText_11" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" TextString="[out_strFilmRate]" Timeout="2" Version="V5">
-                      <uix:NGetText.Target>
-                        <uix:TargetAnchorable BrowserURL="imdb.com/title/tt15203646" ContentHash="_kBg8eWGd06nRKLXsutZVQ" DesignTimeRectangle="964, 498, 29, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzyAccuracy="1" FuzzySelectorArgument="&lt;webctrl parentid='__next' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' tag='SPAN' type='' class='sc-a30a09c4-1 leFYws' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='*' /&gt;" Guid="261a3a98-4095-435d-b36a-d24bb3ab4356" InformativeScreenshot="da82dc84962842abb54513c4c7ea9c7a.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/CiEqf7C3AEK6zoqd22AtiA" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Bad Monkey (TV Series 2024– ) - IMDb' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive" />
-                      </uix:NGetText.Target>
-                    </uix:NGetText>
-                  </Sequence>
-                </uix:NCheckState.IfExists>
-                <uix:NCheckState.IfNotExists>
-                  <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,226" sap2010:WorkflowViewState.IdRef="Sequence_10">
-                    <sap:WorkflowViewStateService.ViewState>
-                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                      </scg:Dictionary>
-                    </sap:WorkflowViewStateService.ViewState>
-                    <Assign sap:VirtualizedContainerService.HintSize="616,166" sap2010:WorkflowViewState.IdRef="Assign_2">
-                      <Assign.To>
-                        <OutArgument x:TypeArguments="x:String">[out_strFilmRate]</OutArgument>
-                      </Assign.To>
-                      <Assign.Value>
-                        <InArgument x:TypeArguments="x:String">["Unknown"]</InArgument>
-                      </Assign.Value>
-                    </Assign>
-                  </Sequence>
-                </uix:NCheckState.IfNotExists>
-                <uix:NCheckState.Target>
-                  <uix:TargetAnchorable BrowserURL="imdb.com/title/tt15203646" CVScreenId="b4dba65a-4b21-4c82-8f80-20e565df3af6" ContentHash="m9OMl9xSJUOU5zYSjQ0Hew" CvTextArea="961, 500, 59, 18" CvTextArgument="7.4/10" CvType="Text" DesignTimeRectangle="983, 498, 29, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='*' parentid='__next' tag='SPAN' class='sc-a30a09c4-1 leFYws' parentclass='sc-a30a09c4-2 bRKtAc' /&gt;" Guid="41c3e684-1f0c-4677-92b5-1d56f94351ca" InformativeScreenshot="5f8fba81e9c697f2ec83c86f4919ac70.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/K9P3b0SDaEuMI9j8E7851A" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Bad Monkey (TV Series 2024– ) - IMDb' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
-                    <uix:TargetAnchorable.Anchors>
-                      <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
-                        <uix:Target DesignTimeRectangle="946, 478, 96, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='IMDb RATING' parentid='__next' tag='DIV' type='' class='sc-a3dab77e-1 czAxxU' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='IMDb RATING' /&gt;" Guid="3412ef5d-3c65-4d84-8bff-ed4f1b509ac1" SearchSteps="FuzzySelector" />
-                        <uix:Target DesignTimeRectangle="1012, 498, 26, 24" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='/10' parentid='__next' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='/10' /&gt;" Guid="15e2db40-d12b-4f98-a411-99a966c4ef47" SearchSteps="FuzzySelector" />
-                      </scg:List>
-                    </uix:TargetAnchorable.Anchors>
-                  </uix:TargetAnchorable>
-                </uix:NCheckState.Target>
-                <sap:WorkflowViewStateService.ViewState>
-                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
-                    <x:Boolean x:Key="IsPinned">False</x:Boolean>
-                  </scg:Dictionary>
-                </sap:WorkflowViewStateService.ViewState>
-              </uix:NCheckState>
-              <uix:NCheckState DisplayName="Check App State 'Film Pop'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="416,48" sap2010:WorkflowViewState.IdRef="NCheckState_3" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" Timeout="2" Version="V5">
-                <uix:NCheckState.IfExists>
-                  <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="650,194" sap2010:WorkflowViewState.IdRef="Sequence_11">
-                    <sap:WorkflowViewStateService.ViewState>
-                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                      </scg:Dictionary>
-                    </sap:WorkflowViewStateService.ViewState>
-                    <uix:NGetText ContinueOnError="True" DisplayName="Get Text 'Pop'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,134" sap2010:WorkflowViewState.IdRef="NGetText_12" ScopeIdentifier="a84d50e2-b8dc-4ec1-a590-b77a2700d947" TextString="[out_strFilmPop]" Timeout="2" Version="V5">
-                      <uix:NGetText.ScrapingOptions>
-                        <InArgument x:TypeArguments="uix:NScrapingOptions" />
-                      </uix:NGetText.ScrapingOptions>
-                      <uix:NGetText.Target>
-                        <uix:TargetAnchorable BrowserURL="imdb.com/title/tt15203646" ContentHash="0mj_XUOC8Uys7N7qttqHBA" DesignTimeRectangle="1205, 504, 34, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='__next' tag='DIV' type='' class='sc-eacc1187-1 cEqTcp' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' /&gt;" Guid="74d69830-5bf8-4342-a8b7-e1338e26f01d" InformativeScreenshot="b58979cc6e175c1ca0405d4447f864e5.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/HXQcAUs2ZE6kaFnbAKXaSw" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Bad Monkey (TV Series 2024– ) - IMDb' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive" />
-                      </uix:NGetText.Target>
-                    </uix:NGetText>
-                  </Sequence>
-                </uix:NCheckState.IfExists>
-                <uix:NCheckState.IfNotExists>
-                  <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="650,226" sap2010:WorkflowViewState.IdRef="Sequence_12">
-                    <sap:WorkflowViewStateService.ViewState>
-                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
-                      </scg:Dictionary>
-                    </sap:WorkflowViewStateService.ViewState>
-                    <Assign sap:VirtualizedContainerService.HintSize="616,166" sap2010:WorkflowViewState.IdRef="Assign_3">
-                      <Assign.To>
-                        <OutArgument x:TypeArguments="x:String">[out_strFilmPop]</OutArgument>
-                      </Assign.To>
-                      <Assign.Value>
-                        <InArgument x:TypeArguments="x:String">["Unknown"]</InArgument>
-                      </Assign.Value>
-                    </Assign>
-                  </Sequence>
-                </uix:NCheckState.IfNotExists>
-                <uix:NCheckState.Target>
-                  <uix:TargetAnchorable BrowserURL="imdb.com/title/tt37433759" ContentHash="ZZjYUXTfmEG7RAU6D_UW6g" DesignTimeRectangle="1224, 504, 34, 24" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='__next' tag='DIV' innertext='*' idx='41' /&gt;" Guid="f471963d-4c48-42a0-8263-fbfa34518453" InformativeScreenshot="26c29b3f666feb512e2494f5c3ad779c.jpg" Reference="Za5uSWdFs0a_LuWB1uDuOQ/dSjgcIHht0q6aMpABflM7Q" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Trinity (TV Series 2026– ) - IMDb' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
-                </uix:NCheckState.Target>
-                <sap:WorkflowViewStateService.ViewState>
-                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
